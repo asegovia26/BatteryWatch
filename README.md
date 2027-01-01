@@ -34,3 +34,7 @@ La firma es local (*ad hoc*): no hace falta cuenta de desarrollador. Para usar *
 - La potencia sale del SMC (`B0AC`, `B0AV`, `PSTR`, `PDTR`), que cambia cada segundo. `AppleSmartBattery` solo se renueva cada ~60 s y se usa como respaldo y para el resto de datos.
 - Las claves del SMC y del registro no son una API documentada y pueden cambiar entre versiones de macOS.
 - Consumo bajo: actualiza cada 2 s (configurable; cada 1 s con el popover abierto) y, con los W ocultos y el popover cerrado, no sondea.
+
+## Licencia
+
+[MIT](LICENSE)
